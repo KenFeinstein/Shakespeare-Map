@@ -14,7 +14,8 @@ An interactive map visualizing every place mentioned in Shakespeare's plays. Cli
 
 ## Live Demo
 
-Visit: [your-github-username.github.io/shakespeare-map](https://your-github-username.github.io/shakespeare-map)
+Visit: [kenfeinstein.github.io/Shakespeare-Map](https://kenfeinstein.github.io/Shakespeare-Map/)
+
 
 ## How It Works
 
@@ -26,19 +27,28 @@ The `extract_quotes.py` script scans the Folger Shakespeare Library texts and:
 
 ## Quick Start
 
+**To view the map** (no setup required):
 1. Clone this repo
-2. Open `index.html` in a browser (or use a local server)
+2. Open `index.html` in a browser
 3. Click on map markers to explore quotes!
+
+The quote data is pre-extracted and included in `locations_data.js`, so it works immediately.
 
 ## Regenerating Data
 
-To add new locations or update the corpus:
+If you want to **add new locations** or **update with different texts**, you'll need the Folger Shakespeare texts:
 
-```bash
-# Edit LOCATION_DATABASE in extract_quotes.py to add locations
-# Then run:
-python3 extract_quotes.py
-```
+1. **Download the texts** from [Folger Shakespeare Library](https://shakespeare.folger.edu/download-the-folger-shakespeare-complete-set/)
+2. **Update the path** in `extract_quotes.py`:
+   ```python
+   CORPUS_DIR = "/path/to/your/shakespeare-texts"
+   ```
+3. **Add locations** to `LOCATION_DATABASE` in `extract_quotes.py`
+4. **Run the script**:
+   ```bash
+   python3 extract_quotes.py
+   ```
+
 
 ## File Structure
 
