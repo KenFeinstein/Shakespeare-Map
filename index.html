@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#f4ece0">
+    <title>Shakespeare's World</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css?v=12">
+
+    <!-- D3.js and TopoJSON -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://unpkg.com/topojson@3"></script>
+
+    <!-- Embedded data -->
+    <script src="world_data.js?v=12"></script>
+    <script src="locations_data.js?v=12"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Shakespeare's World</h1>
+        <p>A Cartography of the Bard's Dramas</p>
+        <div class="location-count">
+            <span id="count-number">0</span> Locations
+        </div>
+    </header>
+
+    <main>
+        <div id="map-container">
+            <div id="loading">Unfurling the map...</div>
+        </div>
+
+        <div id="sidebar" class="glass-panel hidden">
+            <button id="close-sidebar" aria-label="Close">&times;</button>
+            <div class="sidebar-header">
+                <h2 id="location-title">Location</h2>
+                <div id="location-meta"></div>
+            </div>
+            <div class="sidebar-content">
+                <div id="quotes-list"></div>
+            </div>
+        </div>
+    </main>
+
+    <div id="tooltip" class="glass-tooltip"></div>
+
+    <footer>
+        <p>
+            Texts from the <a href="https://shakespeare.folger.edu/" target="_blank" rel="noopener">Folger Shakespeare
+                Library</a>
+            under <a href="https://creativecommons.org/licenses/by-nc/3.0/" target="_blank" rel="noopener">CC BY-NC
+                3.0</a>.
+            Map visualization inspired by <a href="https://github.com/d3/d3-geo" target="_blank"
+                rel="noopener">D3.js</a>.
+        </p>
+    </footer>
+
+    <script src="script.js?v=12"></script>
+</body>
+
+</html>

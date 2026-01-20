@@ -1,0 +1,390 @@
+[
+    {
+        "name": "Venice",
+        "play_references": [
+            "The Merchant of Venice",
+            "Othello"
+        ],
+        "coordinates": {
+            "latitude": 45.4408474,
+            "longitude": 12.3155151
+        },
+        "notes": "City in Italy, significant for trade and a naval power in Shakespeare's time."
+    },
+    {
+        "name": "Verona",
+        "play_references": [
+            "Romeo and Juliet",
+            "The Two Gentlemen of Verona",
+            "The Taming of the Shrew"
+        ],
+        "coordinates": {
+            "latitude": 45.4299,
+            "longitude": 10.98444
+        },
+        "notes": "City in Italy, famous for its Roman amphitheater and as the setting for 'Romeo and Juliet'."
+    },
+    {
+        "name": "Rome",
+        "play_references": [
+            "Julius Caesar",
+            "Coriolanus",
+            "Antony and Cleopatra",
+            "Titus Andronicus"
+        ],
+        "coordinates": {
+            "latitude": 41.902782,
+            "longitude": 12.496366
+        },
+        "notes": "Capital city of Italy, central to several of Shakespeare's Roman plays."
+    },
+    {
+        "name": "Inverness",
+        "play_references": [
+            "Macbeth"
+        ],
+        "coordinates": {
+            "latitude": 57.4791,
+            "longitude": -4.2240
+        },
+        "notes": "City in Scotland, associated with Macbeth's castle."
+    },
+    {
+        "name": "Elsinore ",
+        "play_references": [
+            "Hamlet"
+        ],
+        "coordinates": {
+            "latitude": 56.0361,
+            "longitude": 12.6136
+        },
+        "additional_names": [
+            "Helsingør"
+        ],
+        "notes": "Coastal city in Denmark, home to Kronborg Castle, the setting for 'Hamlet'."
+    },
+    {
+        "name": "Athens",
+        "play_references": [
+            "A Midsummer Night's Dream",
+            "Timon of Athens",
+            "The Two Noble Kinsmen"
+        ],
+        "coordinates": {
+            "latitude": 37.98376,
+            "longitude": 23.72784
+        },
+        "notes": "Capital city of Greece, a setting for several plays, sometimes with mythological or classical allusions."
+    },
+    {
+        "name": "Alexandria",
+        "play_references": [
+            "Antony and Cleopatra"
+        ],
+        "coordinates": {
+            "latitude": 31.205753,
+            "longitude": 29.924526
+        },
+        "notes": "Historic city and major port in Egypt."
+    },
+    {
+        "name": "Stratford-upon-Avon",
+        "play_references": [
+            "(Shakespeare's birthplace)"
+        ],
+        "coordinates": {
+            "latitude": 52.19173,
+            "longitude": -1.708298
+        },
+        "notes": "Market town in England, famous as the birthplace of William Shakespeare."
+    },
+    {
+        "name": "Milan",
+        "play_references": [
+            "The Two Gentlemen of Verona",
+            "The Tempest"
+        ],
+        "coordinates": {
+            "latitude": 45.4642,
+            "longitude": 9.1900
+        },
+        "notes": "Major city in Italy, referred to as the Duchy of Milan."
+    },
+    {
+        "name": "Padua",
+        "play_references": [
+            "The Taming of the Shrew"
+        ],
+        "coordinates": {
+            "latitude": 45.4064,
+            "longitude": 11.8768
+        },
+        "notes": "City in Italy, noted for its university and as a setting for 'The Taming of the Shrew'."
+    },
+    {
+        "name": "Messina",
+        "play_references": [
+            "Much Ado About Nothing"
+        ],
+        "coordinates": {
+            "latitude": 38.1939,
+            "longitude": 15.5562
+        },
+        "notes": "Port city on the island of Cyprus."
+    },
+    {
+        "name": "Illyria",
+        "play_references": [
+            "Twelfth Night"
+        ],
+        "coordinates": {
+            "latitude": 41.3245904,
+            "longitude": 19.4564686
+        },
+        "notes": "Western Balkans."
+    },
+    {
+        "name": "Navarre",
+        "play_references": [
+            "Love's Labour's Lost"
+        ],
+        "coordinates": {
+            "latitude": 42.81687,
+            "longitude": -1.64323
+        },
+        "notes": "Kingdom of Navarre."
+    },
+    {
+        "name": "Windsor",
+        "play_references": [
+            "The Merry Wives of Windsor"
+        ],
+        "coordinates": {
+            "latitude": 51.4777,
+            "longitude": -0.6044
+        },
+        "notes": "Town in England, known for Windsor Castle."
+    },
+    {
+        "name": "Ephesus",
+        "play_references": [
+            "The Comedy of Errors"
+        ],
+        "coordinates": {
+            "latitude": 37.9497,
+            "longitude": 27.3621
+        },
+        "notes": "Ancient Greek city on the coast of Ionia, now in modern Turkey."
+    },
+    {
+        "name": "Sardis",
+        "play_references": [
+            "Julius Caesar"
+        ],
+        "coordinates": {
+            "latitude": 38.4863,
+            "longitude": 28.0375
+        },
+        "notes": "Ancient city in modern Turkey, mentioned as a camp in 'Julius Caesar'."
+    },
+    {
+        "name": "Philippi",
+        "play_references": [
+            "Julius Caesar"
+        ],
+        "coordinates": {
+            "latitude": 41.01306,
+            "longitude": 24.28639
+        },
+        "notes": "Ancient city in Greece, site of a pivotal battle in 'Julius Caesar'."
+    },
+    {
+        "name": "Antium",
+        "play_references": [
+            "Coriolanus"
+        ],
+        "coordinates": {
+            "latitude": 41.4479472,
+            "longitude": 12.6290528
+        },
+        "notes": "Coastal town in Italy, historically known as Antium."
+    },
+    {
+        "name": "Roussillon",
+        "play_references": [
+            "All's Well That Ends Well"
+        ],
+        "coordinates": {
+            "latitude": 43.9031,
+            "longitude": 5.2936
+        },
+        "notes": "Commune in Southern France."
+    },
+    {
+        "name": "Cyprus",
+        "play_references": [
+            "Othello"
+        ],
+        "coordinates": {
+            "latitude": 35.12054,
+            "longitude": 33.93894
+        },
+        "notes": "Port city on the island of Cyprus."
+    },
+    {
+        "name": "Troy",
+        "play_references": [
+            "Troilus and Cressida"
+        ],
+        "coordinates": {
+            "latitude": 39.95750,
+            "longitude": 26.23889
+        },
+        "notes": "Ancient city in modern Turkey, legendary setting of the Trojan War."
+    },
+    {
+        "name": "Bohemia",
+        "play_references": [
+            "The Winter's Tale"
+        ],
+        "coordinates": {
+            "latitude": 50.0755,
+            "longitude": 14.4378
+        },
+        "notes": "Capital city of modern Czech Republic, representing Bohemia, which is famously and anachronistically given 'a seacoast' in the play."
+    },
+    {
+        "name": "London",
+        "play_references": [
+            "King Lear",
+            "Cymbeline",
+            "(various History plays)"
+        ],
+        "coordinates": {
+            "latitude": 51.50740836,
+            "longitude": -0.127698693
+        },
+        "notes": "Capital of England and the United Kingdom, serves as a general representative location for 'Britain' in plays set broadly across the island."
+    },
+    {
+        "name": "Mantua",
+        "play_references": [
+            "Romeo and Juliet"
+        ],
+        "coordinates": {
+            "latitude": 45.1564,
+            "longitude": 10.7914
+        },
+        "notes": "Where Romeo is banished."
+    },
+    {
+        "name": "Florence",
+        "play_references": [
+            "All's Well That Ends Well"
+        ],
+        "coordinates": {
+            "latitude": 43.7696,
+            "longitude": 11.2558
+        },
+        "notes": "Setting for part of All's Well."
+    },
+    {
+        "name": "Agincourt",
+        "play_references": [
+            "Henry V"
+        ],
+        "coordinates": {
+            "latitude": 50.4630,
+            "longitude": 2.1384
+        },
+        "notes": "Battlefield."
+    },
+    {
+        "name": "Harfleur",
+        "play_references": [
+            "Henry V"
+        ],
+        "coordinates": {
+            "latitude": 49.5100,
+            "longitude": 0.2000
+        },
+        "notes": "Once more unto the breach."
+    },
+    {
+        "name": "Southampton",
+        "play_references": [
+            "Henry V"
+        ],
+        "coordinates": {
+            "latitude": 50.9097,
+            "longitude": -1.4044
+        },
+        "notes": "Port of embarkation."
+    },
+    {
+        "name": "Rouen",
+        "play_references": [
+            "Henry VI"
+        ],
+        "coordinates": {
+            "latitude": 49.4432,
+            "longitude": 1.0999
+        },
+        "notes": "Location in Henry VI."
+    },
+    {
+        "name": "Orleans",
+        "play_references": [
+            "Henry VI"
+        ],
+        "coordinates": {
+            "latitude": 47.9029,
+            "longitude": 1.9090
+        },
+        "notes": "Siege of Orleans."
+    },
+    {
+        "name": "Angiers",
+        "play_references": [
+            "King John"
+        ],
+        "coordinates": {
+            "latitude": 47.4784,
+            "longitude": -0.5632
+        },
+        "notes": "Angers, France."
+    },
+    {
+        "name": "Dunsinane",
+        "play_references": [
+            "Macbeth"
+        ],
+        "coordinates": {
+            "latitude": 56.4715,
+            "longitude": -3.2750
+        },
+        "notes": "Dunsinane Hill, Perth Scotland."
+    },
+    {
+        "name": "Birnam Wood",
+        "play_references": [
+            "Macbeth"
+        ],
+        "coordinates": {
+            "latitude": 56.5590,
+            "longitude": -3.5780
+        },
+        "notes": "Birnam, Dunkeld."
+    },
+    {
+        "name": "Fife",
+        "play_references": [
+            "Macbeth"
+        ],
+        "coordinates": {
+            "latitude": 56.2082,
+            "longitude": -3.1495
+        },
+        "notes": "Macduff's home."
+    }
+]
